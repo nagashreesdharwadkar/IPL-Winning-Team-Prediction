@@ -1,0 +1,71 @@
+/* Background */
+.stApp {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+/* Main title */
+/* IPL Title */
+h1 {
+    color: #e10600 !important;
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    text-shadow: 2px 2px 8px rgba(225, 6, 0, 0.3);
+}
+
+/* Labels */
+label {
+    color: white !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+}
+
+/* Selectbox */
+.stSelectbox > div > div {
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 2px solid #3b82f6;
+}
+
+/* Number input */
+.stNumberInput input {
+    background-color: #ffffff;
+    color: black;
+    border-radius: 10px;
+}
+
+/* Button */
+.stButton > button {
+    width: 100%;
+    background: linear-gradient(90deg, #2563eb, #1d4ed8);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 12px;
+    border: none;
+    transition: 0.3s;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(90deg, #1d4ed8, #2563eb);
+    transform: scale(1.02);
+}
+
+/* Success result */
+[data-testid="stMarkdownContainer"] h2 {
+    color: #22c55e;
+    text-align: center;
+}
+
+/* Error message */
+.stAlert {
+    border-radius: 10px;
+}
+
+/* Container */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 900px;
+}
